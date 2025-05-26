@@ -3,5 +3,6 @@
 - [[About Coarse Graining]]
 
 ## Using This Code
+- [[Building this code ]]
 - [[Tutorial]]
 - [[Configuration]]
