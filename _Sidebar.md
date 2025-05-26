@@ -5,4 +5,7 @@
 ## Using This Code
 - [[Building this code ]]
 - [[Tutorial]]
+  - [[ Filtering Scalar ]]
+  - [[ Filtering a Vector ]]
+  - [[ Terrain Following Coordinates ]]
 - [[Configuration]]
